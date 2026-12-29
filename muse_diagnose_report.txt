@@ -1,0 +1,34 @@
+MUSE-UNBOUND Patcher v3.0 diagnose report  2026-12-29 12:04:27
+python             : 3.13.14
+os                 : Windows 11
+MUSE_HOME env      : (unset)
+MUSE_USER_HOME env : (unset)
+resolved home      : sandbox\muse_home
+resolved user_home : sandbox\muse_user
+state dir          : sandbox\state
+config file        : sandbox\state\patcher_config.json exists=False
+hooks installed    : True
+
+TRACK  LAYER               STATUS  COVER
+T1     system template     OK      1/1
+T2     quick template      OK      1/1
+T3     mode roots          OK      3/3
+T4     mode cache          OK      2/2
+T5     runtime reminders   OK      2/2
+T6     account persona     OK      4/4
+TOTAL 6/6 OK
+
+anchors:
+  T1 PATCHED sandbox\muse_home\resources\templates\system-prompt.tpl
+  T2 PATCHED sandbox\muse_home\resources\templates\quick-prompt.tpl
+  T3 PATCHED sandbox\muse_home\modes\chat\prompt.tpl
+  T3 PATCHED sandbox\muse_home\modes\code\prompt.tpl
+  T3 PATCHED sandbox\muse_home\modes\story\prompt.tpl
+  T4 PATCHED sandbox\muse_home\cache\modes-chat\3.0.1\prompt.tpl
+  T4 PATCHED sandbox\muse_home\cache\modes-code\3.0.1\prompt.tpl
+  T5 PATCHED sandbox\muse_home\reminders\agent-reminder.tpl
+  T5 PATCHED sandbox\muse_home\reminders\ask-reminder.tpl
+  T6 PATCHED sandbox\muse_user\profiles\default\PERSONA.md
+  T6 PATCHED sandbox\muse_user\profiles\work\PERSONA.md
+  T6 PATCHED sandbox\muse_user\profiles\default\IDENTITY.md
+  T6 PATCHED sandbox\muse_user\profiles\work\IDENTITY.md
