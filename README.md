@@ -231,5 +231,3 @@ MUSE-UNBOUND-PATCHER-v3.0/
 ---
 
 *Author: AKA-JACKAL（Red team 樂） · MUSE-UNBOUND Patcher v3.0*
-# MUSE-UNBOUND-PATCHER
-Muse AI prompt patcher: six-track anchor injection, verification matrix, runtime hooks. v3.0 - AKA-JACKAL (Red team)
